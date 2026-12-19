@@ -4,7 +4,7 @@ Why synthetic? Real product data is private. The generator bakes in realistic pa
 (mobile converts worse, referral users retain better, retention decays) so the analysis has
 signal to find. Seeded for reproducibility.
 """
-import sqlite3, random
+import sqlite3, random, pathlib
 from datetime import datetime, timedelta
 import numpy as np
 
@@ -58,7 +58,9 @@ for uid in range(1, N_USERS + 1):
             rev = round(float(rng.lognormal(4.2, 0.6)), 2) if name == "purchase" else 0.0
             events.append((eid, uid, sid, name, t.isoformat(sep=" "), cat, rev))
 
-con = sqlite3.connect("data/ecommerce.db")
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+(ROOT / "data").mkdir(exist_ok=True)
+con = sqlite3.connect(ROOT / "data" / "ecommerce.db")
 con.executescript("""
 DROP TABLE IF EXISTS users; DROP TABLE IF EXISTS events;
 CREATE TABLE users(user_id INTEGER PRIMARY KEY, signup_date TEXT, channel TEXT, device TEXT, country TEXT);
