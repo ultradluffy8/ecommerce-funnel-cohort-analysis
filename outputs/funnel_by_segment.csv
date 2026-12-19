@@ -1,0 +1,16 @@
+channel,device,sessions,view_rate,view_to_cart,cart_to_checkout,checkout_to_purchase,session_conversion
+referral,desktop,4167,95.6,25.2,67.5,82.0,13.34
+email,desktop,5674,95.1,24.1,63.8,80.1,11.7
+referral,tablet,550,94.0,20.9,66.7,81.9,10.73
+organic,desktop,9385,89.0,21.8,58.2,71.3,8.06
+email,tablet,865,88.8,19.3,60.8,75.6,7.86
+paid_search,desktop,6789,85.9,20.5,55.4,69.4,6.76
+referral,mobile,6860,81.0,20.1,54.7,63.4,5.64
+paid_search,tablet,959,77.8,21.3,48.4,68.8,5.53
+organic,tablet,1355,83.8,18.5,54.8,63.5,5.39
+email,mobile,9665,77.3,18.5,50.4,64.3,4.64
+social,desktop,4841,72.2,16.8,44.7,60.8,3.31
+organic,mobile,17120,69.3,17.1,43.9,54.8,2.85
+paid_search,mobile,11784,66.9,15.8,43.4,54.9,2.51
+social,tablet,672,65.3,15.5,44.1,50.0,2.23
+social,mobile,7930,56.0,13.6,34.5,49.5,1.3
